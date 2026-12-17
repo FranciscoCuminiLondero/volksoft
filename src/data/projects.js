@@ -1,33 +1,27 @@
 // Real Volk project cases shown in the "Casos reales" section.
-// PLACEHOLDER DATA — replace every entry below with real projects:
-// title, a one-line result/description, a category tag, an image path
-// (drop real screenshots under public/assets/images/ — none of the old
-// Volksoft-branded images belong here), and a link to the live project
-// or case study. Leave `image` null to show a plain tag placeholder
-// instead of a broken/wrong image until you add the real screenshot.
+// Images live under public/assets/images/projects/.
 export const PROJECTS = [
   {
-    id: 'proyecto-1',
-    title: 'Proyecto 1',
-    description: 'Reemplazar con el nombre y resultado real del proyecto.',
+    id: 'inconsciente-en-pantuflas',
+    title: 'Inconsciente en Pantuflas',
+    description:
+      'Web para un espacio de cultura, salud y educación de Rosario: cursos y programas ordenados en una sola página, rápida y pensada para el celular.',
+    descriptionEn:
+      'Website for a culture, health and education space in Rosario: courses and programs in a single fast, mobile-first page.',
     tag: 'Web',
-    image: null,
-    link: '#',
+    image: '/assets/images/projects/iep.webp',
+    link: 'https://inconscienteenpantuflas.vercel.app/',
   },
   {
-    id: 'proyecto-2',
-    title: 'Proyecto 2',
-    description: 'Reemplazar con el nombre y resultado real del proyecto.',
-    tag: 'E-commerce',
-    image: null,
-    link: '#',
-  },
-  {
-    id: 'proyecto-3',
-    title: 'Proyecto 3',
-    description: 'Reemplazar con el nombre y resultado real del proyecto.',
-    tag: 'Landing Page',
-    image: null,
-    link: '#',
+    id: 'rentabilidad-alquileres',
+    title: 'Rentabilidad de alquileres',
+    description:
+      'App web que calcula si un alquiler conviene, con el dólar del día. Cuentas de usuario, propiedades guardadas y suscripción con Mercado Pago.',
+    descriptionEn:
+      'Web app that tells you whether a rental pays off, using the day\'s dollar rate. User accounts, saved properties and Mercado Pago subscriptions.',
+    tag: 'App web',
+    tagEn: 'Web app',
+    image: '/assets/images/projects/rentabilidad.webp',
+    link: 'https://rentabilidad-app-web.vercel.app/',
   },
 ];

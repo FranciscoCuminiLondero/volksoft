@@ -43,7 +43,7 @@
   },
   "cases": {
     "title": "Casos reales",
-    "subtitle": "Proyectos que ya entregamos, con resultados concretos."
+    "subtitle": "Proyectos que diseñamos y desarrollamos de punta a punta."
   },
   "about": {
     "section": {
@@ -58,12 +58,12 @@
     "stats": {
       "technologies": "10+",
       "technologiesLabel": "Tecnologías",
-      "experience": "24/7",
-      "experienceLabel": "Soporte",
-      "delivery": "100%",
-      "deliveryLabel": "Compromiso",
-      "innovation": "∞",
-      "innovationLabel": "Ideas"
+      "experience": "Web + Apps",
+      "experienceLabel": "Lo que hacemos",
+      "delivery": "Rosario",
+      "deliveryLabel": "Argentina",
+      "innovation": "A medida",
+      "innovationLabel": "Sin plantillas"
     }
   },
   "contact": {
@@ -81,14 +81,8 @@
     "info": {
       "title": "Información de Contacto",
       "phone": "+54 9 341 227-2769",
-      "email": "volk-softwares@gmail.com",
+      "email": "volksoftwares@gmail.com",
       "whatsapp": "+54 9 341 227-2769"
-    },
-    "schedule": {
-      "title": "Horario de Atención",
-      "weekdays": "Lunes - Viernes: 9:00 AM - 6:00 PM",
-      "saturday": "Sábado: 10:00 AM - 2:00 PM",
-      "sunday": "Domingo: Cerrado"
     }
   },
   "footer": {

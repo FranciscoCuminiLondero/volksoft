@@ -190,16 +190,6 @@ const Contact = () => {
               </div>
             </div>
           </div>
-          <div className="bg-white/5 border border-white/10 rounded-2xl p-6 md:p-8">
-            <h3 className="text-xl font-bold text-white mb-6">
-              {t('contact.schedule.title')}
-            </h3>
-            <div className="space-y-2 text-gray-300">
-              <p>{t('contact.schedule.weekdays')}</p>
-              <p>{t('contact.schedule.saturday')}</p>
-              <p>{t('contact.schedule.sunday')}</p>
-            </div>
-          </div>
         </div>
       </div>
     </section>

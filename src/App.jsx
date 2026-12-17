@@ -12,7 +12,7 @@ import Contact from './sections/Contact';
 // Site is in pre-launch mode: shows just the logo + "Preparándonos para
 // ustedes". Flip this to false to bring the full site back — nothing
 // below it was removed.
-const COMING_SOON = true;
+const COMING_SOON = false;
 
 function App() {
   if (COMING_SOON) {

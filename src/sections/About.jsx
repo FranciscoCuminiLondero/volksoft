@@ -50,32 +50,32 @@ const About = () => {
           </div>
 
           <div className="grid grid-cols-2 gap-6">
-            <div className="bg-black/40 border border-white/10 rounded-xl p-6 text-center">
-              <div className="text-3xl font-bold text-volk-green mb-2">
+            <div className="bg-black/40 border border-white/10 rounded-xl p-4 sm:p-6 text-center flex flex-col justify-center">
+              <div className="text-lg sm:text-3xl font-bold text-volk-green mb-2 whitespace-nowrap">
                 {t('about.stats.technologies')}
               </div>
               <div className="text-gray-400 text-sm">
                 {t('about.stats.technologiesLabel')}
               </div>
             </div>
-            <div className="bg-black/40 border border-white/10 rounded-xl p-6 text-center">
-              <div className="text-3xl font-bold text-volk-green mb-2">
+            <div className="bg-black/40 border border-white/10 rounded-xl p-4 sm:p-6 text-center flex flex-col justify-center">
+              <div className="text-lg sm:text-3xl font-bold text-volk-green mb-2 whitespace-nowrap">
                 {t('about.stats.experience')}
               </div>
               <div className="text-gray-400 text-sm">
                 {t('about.stats.experienceLabel')}
               </div>
             </div>
-            <div className="bg-black/40 border border-white/10 rounded-xl p-6 text-center">
-              <div className="text-3xl font-bold text-volk-green mb-2">
+            <div className="bg-black/40 border border-white/10 rounded-xl p-4 sm:p-6 text-center flex flex-col justify-center">
+              <div className="text-lg sm:text-3xl font-bold text-volk-green mb-2 whitespace-nowrap">
                 {t('about.stats.delivery')}
               </div>
               <div className="text-gray-400 text-sm">
                 {t('about.stats.deliveryLabel')}
               </div>
             </div>
-            <div className="bg-black/40 border border-white/10 rounded-xl p-6 text-center">
-              <div className="text-3xl font-bold text-volk-green mb-2">
+            <div className="bg-black/40 border border-white/10 rounded-xl p-4 sm:p-6 text-center flex flex-col justify-center">
+              <div className="text-lg sm:text-3xl font-bold text-volk-green mb-2 whitespace-nowrap">
                 {t('about.stats.innovation')}
               </div>
               <div className="text-gray-400 text-sm">

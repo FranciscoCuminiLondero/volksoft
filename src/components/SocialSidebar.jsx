@@ -5,7 +5,7 @@ const SocialSidebar = () => {
     <div className="fixed right-0 top-1/2 transform -translate-y-1/2 bg-white/5 border border-white/10 p-4 rounded-l-2xl z-50">
       <div className="flex flex-col gap-6">
         <a
-          href="mailto:volk-softwares@gmail.com"
+          href="mailto:volksoftwares@gmail.com"
           target="_blank"
           rel="noopener noreferrer"
           className="text-gray-400 hover:text-volk-green transition-colors"
