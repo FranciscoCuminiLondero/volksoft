@@ -6,10 +6,14 @@ import {
   FaBlog,
   FaElementor,
   FaArrowRight,
+  FaMobileAlt,
+  FaWhatsapp,
 } from 'react-icons/fa';
 
 const SERVICE_CARDS = [
   { Icon: FaGlobe, key: 'web-development' },
+  { Icon: FaMobileAlt, key: 'apps' },
+  { Icon: FaWhatsapp, key: 'whatsapp-bots' },
   { Icon: FaFileAlt, key: 'landing-page' },
   { Icon: FaRegUser, key: 'portfolio' },
   { Icon: FaBlog, key: 'blogs' },
@@ -29,11 +33,11 @@ const Services = () => {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+      <div className="flex flex-wrap justify-center gap-6">
         {SERVICE_CARDS.map(({ Icon, key }) => (
           <div
             key={key}
-            className="flex flex-col items-center text-center gap-3 bg-white/5 border border-white/10 hover:border-volk-green/60 rounded-2xl p-6 transition-colors"
+            className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] flex flex-col items-center text-center gap-3 bg-white/5 border border-white/10 hover:border-volk-green/60 rounded-2xl p-6 transition-colors"
           >
             <Icon className="text-volk-green text-3xl" />
             <span className="text-white text-sm font-semibold">

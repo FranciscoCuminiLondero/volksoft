@@ -18,6 +18,14 @@
         "title": "Web Development",
         "description": "Fast, secure websites optimized for search engines."
       },
+      "apps": {
+        "title": "Web & mobile apps",
+        "description": "Custom apps with user accounts, payments and admin dashboards."
+      },
+      "whatsapp-bots": {
+        "title": "WhatsApp bots",
+        "description": "Automatic replies, bookings and inquiries handled around the clock."
+      },
       "landing-page": {
         "title": "Landing Pages",
         "description": "Pages built to turn visits into clients."

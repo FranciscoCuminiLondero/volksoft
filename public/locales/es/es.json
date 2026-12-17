@@ -18,6 +18,14 @@
         "title": "Desarrollo Web",
         "description": "Sitios web rápidos, seguros y optimizados para buscadores."
       },
+      "apps": {
+        "title": "Apps web y móviles",
+        "description": "Aplicaciones a medida con cuentas de usuario, pagos y paneles de gestión."
+      },
+      "whatsapp-bots": {
+        "title": "Bots de WhatsApp",
+        "description": "Respuestas automáticas, turnos y consultas atendidas las 24 horas."
+      },
       "landing-page": {
         "title": "Landing Pages",
         "description": "Páginas diseñadas para convertir visitas en clientes."
