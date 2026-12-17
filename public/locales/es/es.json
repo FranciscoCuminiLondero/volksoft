@@ -68,21 +68,24 @@
   },
   "contact": {
     "title": "Contactanos",
-    "subtitle": "Contanos tu proyecto y te respondemos a la brevedad.",
-    "form": {
-      "name": "Nombre",
-      "email": "Correo Electrónico",
-      "message": "Mensaje",
-      "submit": "Enviar Mensaje",
-      "sending": "Enviando...",
-      "success": "¡Mensaje enviado correctamente! Te contactaremos pronto.",
-      "error": "Error al enviar el mensaje. Por favor, inténtalo de nuevo."
-    },
+    "subtitle": "Escribinos por WhatsApp o Instagram y te respondemos a la brevedad.",
     "info": {
       "title": "Información de Contacto",
       "phone": "+54 9 341 227-2769",
       "email": "volksoftwares@gmail.com",
       "whatsapp": "+54 9 341 227-2769"
+    },
+    "channels": {
+      "whatsapp": {
+        "title": "WhatsApp",
+        "handle": "+54 9 341 227-2769",
+        "cta": "Escribinos"
+      },
+      "instagram": {
+        "title": "Instagram",
+        "handle": "@volk.softwares",
+        "cta": "Seguinos"
+      }
     }
   },
   "footer": {
